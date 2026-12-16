@@ -9,7 +9,7 @@ package paquete1;
  *
  * @author reroes
  */
-public class Ejemplo041 {
+public class Ejemplo042 {
 
     /**
      * @param args the command line arguments
@@ -20,6 +20,7 @@ public class Ejemplo041 {
         // arreglo de tipo entero
         // int[] arreglo1 = new int[5];
         int suma = 0;
+        double promedio;
         int[] arreglo1 = {1000, 1, 2, 2000, 300};
         String acumulador = "";
         // System.out.println(arreglo1.length);
@@ -30,8 +31,11 @@ public class Ejemplo041 {
                     + "con valor %d\n", 
                     acumulador,i, arreglo1[i]);
         }
-        acumulador = String.format("%sLa suma total es: %d\n", 
-                acumulador, suma);
+        promedio =(double) suma / arreglo1.length;
+        // el duble antes de suma hace q se vuelva double cuando antes era entero, pero solo para la operacion
+        acumulador = String.format("%sLa suma total es: %d\nEl promedio de todos los "
+                + "valores es: %.2f", 
+                acumulador, suma, promedio);
         System.out.printf("%s\n", 
                 acumulador);
         
