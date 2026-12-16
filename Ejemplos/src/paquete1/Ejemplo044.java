@@ -27,7 +27,7 @@ public class Ejemplo044 {
         for (int i = 0; i < arreglo1.length; i++){
             System.out.printf("Ingrese el valor del arreglo%d: ", i);
              valor = entrada.nextInt();
-             if (valor < 18 || valor >=60){
+             if (valor < 18 || valor >60){
                  valor = 17;
              }
             arreglo1[i]= valor;
