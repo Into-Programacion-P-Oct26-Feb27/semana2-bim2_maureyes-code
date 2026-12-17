@@ -11,7 +11,7 @@ import java.util.Scanner;
  *
  * @author reroes
  */
-public class Ejemplo09 {
+public class Ejemplo091 {
 
     /**
      * @param args the command line arguments
@@ -22,16 +22,21 @@ public class Ejemplo09 {
         // Se declara un arreglo de tipo double, llamado promedios
         double[] promedios =  {8.1, 9, 9.5, 10, 9.9};
         String[] estudiantes = {"Luis", "Ana", "Mónica", "José", "Juan"};
+        String[] ciclo= {"Ciclo1", "Ciclo2", "Ciclo3", "Ciclo4", "Ciclo5"};
+        String[] carrera = {"Arquitectura","Comoputacion","Ing.Civil",
+        "Psicologia","Artes"};
         
         String mensajeFinal = ""; // variable que acumula un reporte final
         // Se hace uso del ciclo repetitivo for para recorrer los arreglos
         // y presentar los valore de las posiciones
         
         for (int i = 0; i < promedios.length; i++) { // estudiantes.length 
-            mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f\n", 
+            mensajeFinal = String.format("%sEstudiante:%s - promedio: %.4f - Carrera: %s"
+                    + " - Ciclo: %s\n", 
                     mensajeFinal,
                     estudiantes[i].toUpperCase(),
-                    promedios[i]);
+                    promedios[i],
+                    carrera[i], ciclo[i]);
         }
         
         System.out.printf("%s\n", mensajeFinal);
